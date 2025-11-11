@@ -1,0 +1,18 @@
+========================================
+SOLICITUD DE ELIMINACIÓN DE CUENTA
+========================================
+Aplicación: Venta Sut
+Fecha: 10/11/2025, 23:30:12
+
+DATOS DEL USUARIO:
+------------------
+Nombre: Juan Pérez
+Email: juan.perez@example.com
+Teléfono: +52 123 456 7890
+Usuario en App: juanp123
+
+MOTIVO:
+-------
+Ya no uso la aplicación y prefiero eliminar mi cuenta por privacidad.
+
+========================================
